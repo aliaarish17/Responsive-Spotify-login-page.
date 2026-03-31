@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+html,body{
+    height: 100%;
+    width: 100vw;
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background: linear-gradient(180deg, #1DB954 0%, #191414 100%);
+    
+}
+.nav1 img{
+    width: 150px;
+    padding-bottom: 20px;
+    margin-top: 20px;
+}
+
+.nav1{
+    display: flex;
+    align-items:center ;
+justify-content: center;
+    gap: 30px;
+    padding-left: 20px;
+    padding-top: px;
+    align-items: center ;
+}
+
+.SEARCH{
+        display: flex;
+       position: relative;
+       padding: 20px 20px 20px 20px;
+       padding-right: 0%;
+    
+        
+    }
+.SEARCH i{
+   
+    position: absolute;
+    left: 30px;
+    
+}
+.SEARCH .searching{
+        border: 2px solid #ccc;
+        border-radius: 50px;
+        outline: none;
+        padding-left: 30px;
+
+}
+
+    
+
+
+.nav2{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    gap: 30px;
+    padding-right: 30px;
+    
+    padding-top: 13px;
+}
+
+a {
+   text-decoration: none;
+}
+span{
+    color: black;
+}
+ h4{
+    font-size: 20px;
+    font-weight: 40px;
+}
+    
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .main{
+   display: grid;
+   grid-template-rows: 300px auto;
+   width: 100vw;
+   height: 100vh;
+   place-items: center;
+   background-color: #191414;
+
+    
+}
+
+.main .head{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+   
+  
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+   
+
+}
+.main h1{
+    font-size: 70px;
+    left: 10px;
+    position: relative;
+}
+.main h1 span{
+  color: #1DB954;
+}
+
+.main .head img{
+    position: relative;
+    width: 120px;
+    height: 160px;
+    
+
+}
+
+ .form{
+    
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    left: 30px;
+    
+    
+        position: relative;
+    
+    
+    
+  
+   
+
+}
+
+.formm{
+    display: flex;
+    flex-direction: column;
+    
+    
+    position: relative;
+}
+.form .email{
+    width: 300px;
+    
+    padding-bottom: 20px;
+    position: relative;
+}
+.form .email .ri-global-fill{
+    position: absolute;
+    left: 1px;
+    color: #121212;
+    margin-top: 12px;
+    
+}
+
+.form input{
+     line-height: 20px;
+     border-radius: 10px;
+     padding: 10px 10px 10px  ;
+     width: 270px
+     
+}
+
+.btn{
+    background-color: #1DB954;
+    width: 100%;
+    border-radius:10px ;
+    padding: 10px 10px 10px 10px ;
+ }
+ 
+
+ .form-divider{
+ display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right: 10px;
+ }
+.form-divider span{
+    color: white;
+    margin: 20px;
+}
+.social-login-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+   width: 100%;
+
+}
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid #535353;
+  
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+.social-btn i {
+    margin-right: 12px;
+    font-size: 20px;
+}
+    
+    
+.main .footer ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 60px;
+    position: relative;
+}
+
+ul li{
+    color:#ccc;
+    position: relative;
+    left: 50px;
+}
+
+.form .fut{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px 10px 10px 10px;
+}
+
+.fut h3 a{
+    color: #ccc;
+}
+
+
+
+@media (max-width:600px) {
+    .nav2 h4 {
+        display: none;
+    }
+
+    .nav2 .ri-menu-3-line {
+        margin-left: 30px;
+        justify-content: center;
+        padding-bottom: 16px;
+        font-size: larger
+    }
+
+    .SEARCH {
+        display: none;
+
+    }
+
+    .nav1 h4 {
+        display: none;
+    }
+
+    .nav1 .ri-group-fill {
+        font-size: larger;
+    }
+
+    .main{
+        
+        position: relative;
+        justify-content: center;
+        align-items: center;
+     
+    }
+
+    .form{
+        left: 26px;
+
+    }
+
+    .form .form-divider{
+        display: none;
+    }
+
+    .form .social-login-container{
+        display: none;
+    }
+
+    .fut{
+        position: relative;
+    right: 50px;
+    }
+
+
+
+
+}
